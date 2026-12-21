@@ -1,0 +1,8 @@
+fastapi
+pytest
+python-dotenv
+requests
+sqlalchemy
+sqlmodel
+pytest-mock
+psycopg2-binary
